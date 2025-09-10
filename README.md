@@ -1,4 +1,5 @@
 Llanos Gisel 
+
 Qué hace el programa
 Este programa permite jugar al clásico Piedra, Papel o Tijera contra la computadora.
 •	La partida está definida como “mejor de 5” 
